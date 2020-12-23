@@ -1,0 +1,3 @@
+Tema: Aplikacija za fudbalsku ligu (vlastiti prijedlog) 
+
+U ligi se takmiči određeni broj klubova koji međusobno odigrava utakmice. Klubovi imaju određeni broj igrača, jednog trenera i budžet. Moguće je kupiti igrača od drugog kluba, prodati ga drugom klubu, otpustiti ili dovesti igrača koji nema angažman. Ligu osim klubova čine i sudije koje sude maksimalno jednu utakmicu po kolu. Moguće bi bilo saznati i statističke podatke kao što su tabela, lista najboljih strijelaca i najboljih asistenata u sezoni.
